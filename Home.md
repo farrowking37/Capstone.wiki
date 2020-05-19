@@ -5,4 +5,7 @@ This wiki intends to document the process I undertook in designing and implement
 My name is John. I'm a student at Champlain College entering my fourth year of schooling. This github repository represents my Capstone project, a final that demonstrates what I have learned and my ability to seek out new information and apply them to a real world problem. 
 
 ## Capstone Topic Ideas
-[[Topic Ideas]]
+> 💡 These are the current ideas that I have for my capstone project. Click the link to each page to read a description of each idea.
+* [[Automated Anti-Forensics]]
+* [[OSINT Scraper]]
+* [[Exfiltration Tool]]
