@@ -10,6 +10,6 @@ My name is John. I'm a student at Champlain College entering my fourth year of s
 * [[OSINT Scraper]]
 * [[Exfiltration Tool]]
 
-## Capstone Topic De compositions
+## Capstone Topic Decompositions
 > :bulb: These are topic decomposition for my project. Each one contains a MindMap of areas to explore, along with an explanation of each node.
 * [[Automated Anti-Forensics Decomposition]]
