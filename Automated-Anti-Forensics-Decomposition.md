@@ -1,7 +1,6 @@
 ![The Mind Map for the Automated Anti-Forensics Decomposition](https://github.com/farrowking37/Capstone/blob/master/topics/AntiForensics/Anti-ForensicsMindMap.png)
 
 
-***
 # Automated Anti-Forensics
 	## Program Function
 
