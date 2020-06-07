@@ -5,6 +5,7 @@
     * [[OSINT Scraper]]
     * [[Exfiltration Tool]]
   * [Capstone Decompositions](https://github.com/farrowking37/Capstone/wiki#capstone-topic-decompositions)
+  * [Citations](https://github.com/farrowking37/Capstone/wiki#Citations)
 
 
 
