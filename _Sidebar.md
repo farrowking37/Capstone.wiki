@@ -4,6 +4,7 @@
     * [[Automated Anti-Forensics]]
     * [[OSINT Scraper]]
     * [[Exfiltration Tool]]
+  * [[Weekly Notes and Reflection]]
   * [Capstone Decompositions](https://github.com/farrowking37/Capstone/wiki#capstone-topic-decompositions)
   * [Citations](https://github.com/farrowking37/Capstone/wiki#Citations)
 
