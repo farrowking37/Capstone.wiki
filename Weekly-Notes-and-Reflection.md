@@ -1,4 +1,4 @@
-:bulb: This is a weekly, running narrative describing the progress that I have made on my Capstone
+> :bulb: This is a weekly, running narrative describing the progress that I have made on my Capstone
 
 # Week of June 15th
 This week I completed my first project, evaluating 4 different tools that could be used for anti-forensics purposes. Among these, the most successful tool was CCleaner, very surprising considering other professional level analysis found that it was overall unsuccessful at destroying browser artifacts. 
