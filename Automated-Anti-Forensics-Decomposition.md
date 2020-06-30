@@ -104,3 +104,6 @@ This node colored red to indicate my unfamiliarity with creating a custom script
 
 # Projects
 > :bulb: This section will track all projects associated with this Capstone Topic Idea
+[Project 1](https://github.com/farrowking37/Capstone/projects/2) - Anti Forensics Tool Evaluation
+
+[Project 2](https://github.com/farrowking37/Capstone/projects/3) - Data Hiding Techniques in Windows 10
