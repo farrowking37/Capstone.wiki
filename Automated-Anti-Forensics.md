@@ -13,6 +13,6 @@ In order to complete this project, I believe I would have to accomplish the foll
 3. Create an automated tool that could determine which artifacts are present, and reset each automatically.
 
 ## Projects
-[Project 1][https://github.com/farrowking37/Capstone/projects/2] - Anti Forensics Tool Evaluation
+[Project 1](https://github.com/farrowking37/Capstone/projects/2) - Anti Forensics Tool Evaluation
 
-[Project 2][https://github.com/farrowking37/Capstone/projects/3] - Data Hiding Techniques in Windows 10
+[Project 2](https://github.com/farrowking37/Capstone/projects/3) - Data Hiding Techniques in Windows 10
