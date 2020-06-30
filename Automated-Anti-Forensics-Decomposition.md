@@ -101,3 +101,6 @@ Allow the users to select for only a small subset of techniques to be run
 Allow the users to script their own techniques or methods in a similar way to NVMEs or Metasploit packages
 			
 This node colored red to indicate my unfamiliarity with creating a custom scripting language
+
+# Projects
+> :bulb: This section will track all projects associated with this Capstone Topic Idea
