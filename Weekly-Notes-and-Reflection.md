@@ -9,3 +9,7 @@ I was also able to get an updated version of Timestomp called Timestomper runnin
 This week was rather slow. Due to outside obligations to work, job hunting, and family, I was unable to put in a lot of development into my capstone this week. However, I did do a lot of thinking about where the next step in my project would be. Having found the concept of data hiding to be interesting, and having received information and resources on several data hiding techniques from other professors at Champlain, I decided that my next project would be devoted to creating a proof of concept for various data hiding techniques. 
 
 My intent is to code these in python, or to perform them manually, but other5 programming languages or methods will be explored.  
+
+# Week of June 29th
+
+This week I was able to make much more progress on my project. I started by researching a few different data hiding techniques that were viable on windows. The four most promising techniques that I had found were using steganography, particularly least significant bit steganography, NTFS alternative data streams, hiding data in the MBR or GPT, and manipulating the .zip file format to hide files within it. I performed a manual proof of concept for the first two techniques, and I am working on trying to demonstrate at least manipulating the .zip file format by hand before I try to find a tool that can perform this technique.
