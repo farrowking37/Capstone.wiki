@@ -6,3 +6,13 @@
 | |  This paper discusses the basic anti-forensics process, as well as evaluating several available tools. |
 | 3 | “TimeStomp.” Offensive Security, Offensive Security, 16 Oct. 2009, www.offensive-security.com/metasploit-unleashed/TimeStomp/.
 | | A guide by Offensive Security discussing how to use TimeStomp. Will be my goto how-to when I attempt to analyze the tool myself. |
+| 4 | Arntz, Pieter. “Introduction to Alternate Data Streams.” Malwarebytes Labs, 30 Mar. 2016, blog.malwarebytes.com/101/2015/07/introduction-to-alternate-data-streams/.
+| | A quick and simple introduction to the concept of alternate data streams produced by Malwarebytes | 
+| 5 | “Hiding in the Familiar: Steganography and Vulnerabilities in Popular Archives Formats.” Black Hat, cdn2.hubspot.net/hubfs/3375217/Reversing_Labs_November%202018/File/NyxEangine_BlackHat-EU-10-Whitepaper.pdf.
+|| A paper put together by NyxEngine as part of a talk they gave at BlackHat. Discusses data hiding in .zip files | 
+| 6 | Murali, Anand. “A Guide to Video Steganography Using Python.” Medium, Better Programming, 18 May 2020, medium.com/better-programming/a-guide-to-video-steganography-using-python-4f010b32a5b7.
+|| A guide that discusses a technique to perform video steganography using python. | 
+| 7 | Newman, Lily Hay. “What Is Steganography?” Wired, Conde Nast, 26 June 2017, www.wired.com/story/steganography-hacker-lexicon/.
+|| A basic, nontechnical overview of what steganography is. | 
+| 8 | Siper, Alan, et al. “The Rise of Steganography.” Proceedings of Student/Faculty Research Day, CSIS, Pace University, 6 May 2005.
+|| A paper put together by students at Pace University discussing the history of Steganography. | 
