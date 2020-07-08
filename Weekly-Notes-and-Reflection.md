@@ -13,3 +13,7 @@ My intent is to code these in python, or to perform them manually, but other5 pr
 # Week of June 29th
 
 This week I was able to make much more progress on my project. I started by researching a few different data hiding techniques that were viable on windows. The four most promising techniques that I had found were using steganography, particularly least significant bit steganography, NTFS alternative data streams, hiding data in the MBR or GPT, and manipulating the .zip file format to hide files within it. I performed a manual proof of concept for the first two techniques, and I am working on trying to demonstrate at least manipulating the .zip file format by hand before I try to find a tool that can perform this technique.
+
+# Week of July 6th
+
+This week was slower. Due to a combination of the holiday weekend as well as additional pressure from work I was only able to complete the evaluation of various data hiding techniques by documenting data hiding in .zip folders. I also intended to discuss some of the consequences of this project, but could not find many good academic sources discussing the benefits and costs of public disclosure of vulnerabilities/techniques. 
