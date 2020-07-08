@@ -11,3 +11,7 @@ In order to complete this project, I believe I would have to accomplish the foll
 1. Research common forensic artifacts on all target operating systems.
 2. Research methods used to erase or reset these artifacts to a default state. 
 3. Create an automated tool that could determine which artifacts are present, and reset each automatically.
+
+
+[[Project 1 Documentation]]
+[[Project 2 Documentation]]
