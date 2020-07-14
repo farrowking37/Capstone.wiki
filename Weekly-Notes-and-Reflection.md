@@ -17,3 +17,6 @@ This week I was able to make much more progress on my project. I started by rese
 # Week of July 6th
 
 This week was slower. Due to a combination of the holiday weekend as well as additional pressure from work I was only able to complete the evaluation of various data hiding techniques by documenting data hiding in .zip folders. I also intended to discuss some of the consequences of this project, but could not find many good academic sources discussing the benefits and costs of public disclosure of vulnerabilities/techniques. 
+
+# Week of July 13th
+This week I completed the proof of concept that I had intended to create as the end result of this project. Looking at the various data hiding techniques that I had explored, I figured one of the simplest to design and implement would be a cipher. I created a cipher of my own design that generates a translation dictionary for the majority of the standard ASCII character set. Each character in the message is translated into one of the words in the list, chosen at random from all possible words. This improves the cipher's resistance to frequency analysis. Expanding this proof of concept is where I hope I continue to develop this project going forward.
