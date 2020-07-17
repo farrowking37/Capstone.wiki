@@ -13,24 +13,24 @@ Slacker has two basic modes of operation, one for writing files to slack space a
 
 
 ![Fig. 1.](https://user-images.githubusercontent.com/47750499/87797465-b6363e80-c818-11ea-8783-da224b121b3f.png)
-__Fig. 1. The Man Page for Slacker.exe__
+_Fig. 1. The Man Page for Slacker.exe_
 
 The basic procedure for using slacker is to first run the command using the -s argument. This allows you to specify a file to be hidden, the root directory whose slack space you want to have the file stored, where the file storing the metadata needed to retrieve this file should be kept, a password to protect this file, as well as some options regarding how slacker should attempt to utilize the slack space that it has available. Once you have written a file using this method, you simply call slacker with the -r argument, allowing you to specify which metadata file you want to use to retrieve the data, the password associated with that file, and the location where you want the file to be saved. 
 For this reason, the investigation process for this tool at this moment will be relatively short. I am still waiting to receive access to proper forensics tools from Champlain College professors, and as such cannot perform the slack space analysis that would be required to understand the difference between the various options provided. Without any ability to view the slack space there is no way for me to know what the difference between “Dumb” and “Intelligent” slack space selection looks like. I will return to this evaluation once access to those tools has been granted.
 I began by choosing what file I wanted to hide. Given the limited amount of free slack space likely available on this PC, I instead decided to hide a text file containing a fake list of employees in the company who I planned to fire. I called this file “FiringList.txt”
 
 ![Fig. 2.](https://user-images.githubusercontent.com/47750499/87797516-c6e6b480-c818-11ea-8229-205449cf3bed.png)
-__Fig. 2. The contents of FiringList.txt before being stored in slack space.__
+_Fig. 2. The contents of FiringList.txt before being stored in slack space._
 
 With the file created, the next step was to store it in the Slack Space. I created the file on the desktop so that I could attempt to store it within the slack space of the files within the Documents folder on the PC. My first attempt at performing this procedure used the command shown below, resulting in an error where slacker was unable to access files on the C:\ volume
 
 ![Fig. 3.](https://user-images.githubusercontent.com/47750499/87797543-d239e000-c818-11ea-9f7f-2fb107106830.png)
-__Fig. 3. The first slacker command attempted along with the resulting error message__
+_Fig. 3. The first slacker command attempted along with the resulting error message_
 
 After receiving this error I figured that slacker may require to have administrator permissions in order to run. I restarted my PowerShell session as an administrator, and attempted to run the same command again. I received the same error.
 
 ![Fig. 4.](https://user-images.githubusercontent.com/47750499/87797623-f7c6e980-c818-11ea-97b7-ec380e019e43.png)
-__Fig. 4. The same error message displayed in an administrator powershell window__
+_Fig. 4. The same error message displayed in an administrator powershell window_
 
 Troubleshooting on the web mentioned that this error could occur in cases where the folders in question had been set to read only. Curious to see if that was the case, I checked the properties of both the Desktop and Documents folder to find that the “Read-Only” flag had been set to on for both folders. After toggling these off, I attempted to run the command again and again received the same error. I also attempted to run the program targeting the root C:\ folder as the target for slack space, thinking maybe there was just not enough available for the tool to work. Again, I received an error. I then considered that this may be an issue caused by the nature of VMWare’s virtual hard disk system. For this reason, I attempted to run Slacker on my own personal desktop system. I ran into the same errors there, even after setting both my desktop and documents folder to be not read only and running the command as an administrator. 
 Further investigation showed that it was impossible to toggle folders to read only within Windows 10. This was likely due to some security feature within the operating system. I attempted to remediate the problem using several different trouble shooting steps, including removing the “SYSTEM” user as a folder owner, disabling Microsoft’s folder protection, and making myself the owner of the entire C:\ drive to no avail. It seems likely that some step this tool performs has since been flagged as suspicious activity and is blocked by Microsoft in it’s most recent operating system. Further analysis is required.
