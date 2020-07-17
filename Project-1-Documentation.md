@@ -3,7 +3,7 @@
 Slacker.exe is a tool that allows users to hide files within the slack space that is inherent to modern NTFS file systems. Slack space is unused space in a file that occurs due to the design of modern hard drives. Since most drives have set cluster sizes of about four kilobytes, any file that does not use 100% of that space will have remaining, empty space that is inaccessible using traditional file exploring software. Storing files in slackspace can be a clever avoidance technique to hide critical files while you are in the process of performing an attack. While it may have once been a more powerful anti-forensic technique, most modern forensic tools can perform slack space analysis. Slacker does use symmetric encryption measures to protect some of it’s data making this type of analysis harder.
 
 ## Installation
-Installing slacker.exe is a fairly simple process. As a standalone executable, the only steps needed are to download the tool and browse to it’s directory using a command line too like PowerShell or cmd.exe. There are multiple places where this tool can be found on the internet, but I chose to download it from a repistory of forensic tools maintained on github by the user codejanus. You can find the repository containing slacker.exe at the following address: https://github.com/codejanus/ToolSuite
+Installing slacker.exe is a fairly simple process. As a standalone executable, the only steps needed are to download the tool and browse to it’s directory using a command line too like PowerShell or cmd.exe. There are multiple places where this tool can be found on the internet, but I chose to download it from a repistory of forensic tools maintained on github by the user codejanus. You can find the repository containing slacker.exe at the following address: [https://github.com/codejanus/ToolSuite](https://github.com/codejanus/ToolSuite)
 
 In order to ensure that there would be enough files on my virtual machines disk for Slacker to work properly, I first transferred over a number of pictures, documents, and music files from my own personal computer into the VM environment. I also installed several programs that would be typical on an average users PC, each of which would have created their own files on the disk.
 
@@ -37,4 +37,44 @@ Further investigation showed that it was impossible to toggle folders to read on
 
 ## Conclusions
 While Slacker seems like it would be an interesting and useful tool, I was unable to get a working build of it to run either in my virtual windows 10 environment or on my live desktop PC. For this reason I will have to label it as impossible to complete for now until I can get access to a wider range of operating systems to test the tool on.
+
+
+# TimeStomp Evaluation
+
+## Introduction
+TimeStomp is a piece of anti-forensics software that is designed to edit the MACE (Modified-Accessed-Created-Entry) attributes of a file. These attributes, if left intact, can aid a forensic investigator in putting together a timeline for events on a computer. By carefully taking note of when suspicious files were created, where, and by whom, they might be able to determine how the breach occurred. If, however, we modify all these timestamps to read the same value, or to read completely random values the process of creating the timeline will be much more complex. This will slow down the rate of investigation, making it more time intensive, and therefore expensive, to complete an investigation of the case. 
+
+## Installing TimeStomp
+My first step in installing TimeStomp was finding a website where it was available to be downloaded. Thankfully, former LCDI head Jon Rajewski has a copy of the tool available to download on his blog. You can find it, and other forensic resources, available at [https://www.jonrajewski.com/resources/](https://www.jonrajewski.com/resources/)
+To download the tool, I simply clicked on the  “TimeStomp.exe” link under the “Anti-Forensic Tools” section of the page. When prompted by windows, I opted to save the file. Doing this placed the “timestomp.exe” program into my windows downloads folder. Attempting to running this executable gave me the windows notice that “This app can’t run on your PC”
+
+![image](https://user-images.githubusercontent.com/47750499/87797994-70c64100-c819-11ea-8219-a58c95c72aa0.png)
+_Fig 1. The Windows Error Message_
+
+This error led me to seek out another sort of the program. I found a github repository of various cybersecurity tools maintained by the user codejanus. You can find the repository here: [https://github.com/codejanus/ToolSuite](https://github.com/codejanus/ToolSuite)
+This repository contained a copy of timestomp that I attempted to download. While this version of the program did seem to run, it was also immediately detected by Windows Defender which detected it as a virus. I disabled Windows Defender following the steps underlined in the “Disabling Windows Defender” section.
+After disabling Windows Defender, I redownloaded TimeStomp and attempted to run it both by trying to launch it as an application, as well as trying to call it at the powershell command line. Unfortunately, neither method worked, both displaying the same “This executable is not a valid application for this OS” error. For this reason, I was forced to seek out an alternative application that did work for Windows 10.
+ 
+![Fig. 2.](https://user-images.githubusercontent.com/47750499/87798079-8d627900-c819-11ea-8603-a7857fbaf791.png)
+_Fig. 2. The same Error Message as it appears in Powershell._
+
+
+# Disabling Windows Defender
+In order to complete the installation process for TimeStomp.exe, I was required to disable Windows Defender, which analyzed and detected the program as a virus. To do this, I took the following steps.
+1. I launched Windows Defender and received the following view.
+
+![Fig. 3.](https://user-images.githubusercontent.com/47750499/87798169-abc87480-c819-11ea-8cd8-7b684d9c8042.png)
+_Fig 3. The Windows Defender Main Window_
+
+2. I clicked the settings button visible in the upper right-hand corner in the above screenshot
+3. In the windows setting menu that was created, I disabled Real-time protection. This would keep Windows Defender from actively trying to scan my PC while it was in use.
+
+![Fig. 4.](https://user-images.githubusercontent.com/47750499/87798236-bd118100-c819-11ea-8945-9167f91b4667.png)
+Fig 4. The Modified Windows Defender Setting
+
+With these steps completed, Windows Defender is disabled for long enough for the evaluation to be completed.
+
+## Conclusions
+While timestomp is one of the most referenced pieces of anti-forensics softwar, it does not appear to run on a basic Windows 10 installation. Windows 10 is an incredibly common operating system to find in modern enterprise environments as well as in home user use. If it is unable to affect these machines, the tool is unfortunately not worth considering. 
+However, timestomp is just one tool that can perform this type of technique. I will instead be analyzing other tools that should be able to edit the MACE values of files on Windows 10 systems.
 
