@@ -2,7 +2,7 @@
 
 ## Least Significant Bit Stego in JPG Images
 [Least Significant Bit Stego in JPG images](https://drive.google.com/file/d/1sCZs9f4zv1RhukvIpD4MmkJ5DRGo-jOb/view?usp=sharing)
-[NTFS Alternative Data Streams](https://drive.google.com/file/d/1pkqEMRWcjoqBwm4-fXX4ClX_rkqkEkMN/view?usp=sharing)
+
 
 ## NTFS Alternative Data Streams
 [NTFS Alternative Data Streams](https://drive.google.com/file/d/1pkqEMRWcjoqBwm4-fXX4ClX_rkqkEkMN/view?usp=sharing)
