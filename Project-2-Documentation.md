@@ -13,6 +13,12 @@ Least Significant Bit Steganography is most commonly performed on image files, t
 
 
 ## NTFS Alternative Data Streams
+
+### Introduction
+NTFS Alternative Data Streams are a feature of the NTFS file system that allows for additional data to be stored alongside a file. While there are legitimate uses for these streams I will be discussing the data hiding potential of this simple technique
+
+### Methodology
+The NTFS file system has the concept of a data stream. Every file by default has at least one default stream where all the data for the file is stored. However, multiple streams of data can be associated with a file. In legitimate use, these streams are often used to store metadata about the file, or other information that a program may need to process the file that should not be included within the file itself. However, it is fairly easy to simply create a data stream of your own and add textual information to it. In Windows, this can be performed in Powershell using the technique shown in the video below. Since these streams are not reported in the file size and can be created in any file alternative data streams are an incredibly useful tool in file hiding. This technique is often limited to Windows environments as both MacOS and most Linux distributions use other file system formats by defualt. 
 [NTFS Alternative Data Streams](https://drive.google.com/file/d/1pkqEMRWcjoqBwm4-fXX4ClX_rkqkEkMN/view?usp=sharing)
 
 
