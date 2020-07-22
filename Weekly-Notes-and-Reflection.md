@@ -20,3 +20,6 @@ This week was slower. Due to a combination of the holiday weekend as well as add
 
 # Week of July 13th
 This week I completed the proof of concept that I had intended to create as the end result of this project. Looking at the various data hiding techniques that I had explored, I figured one of the simplest to design and implement would be a cipher. I created a cipher of my own design that generates a translation dictionary for the majority of the standard ASCII character set. Each character in the message is translated into one of the words in the list, chosen at random from all possible words. This improves the cipher's resistance to frequency analysis. Expanding this proof of concept is where I hope I continue to develop this project going forward.
+
+# Week of July 20th
+This week was spent handling some administrative tasks for this project. I transferred my documentation of Project 1 into the github wiki, and wrote new textual documentation for my technique analysis in Project 2. In following weeks I will be working on making my proof of concept cipher operate on the actual bytecode of files rather than on only ASCII text. This would make it more of a data hiding tool, bringing it closer to an encryption technique. 
