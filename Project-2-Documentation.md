@@ -25,6 +25,14 @@ The NTFS file system has the concept of a data stream. Every file by default has
 
 
 ## Data Hiding in .zip Archives
+
+### Introduction
+Data hiding in .zip archives exploits the structure of the .zip file format in order to make files within the archive disappear from common end user views. 
+
+### Methodology
+The .zip file format is structured fairly simply. The majority of the file is taken up by data entries. These entries are comprised of a header describing what the file is, and the contents of the compressed file immediately afterwards. At the end of the file is a central directory. The directory retains a few key pieces of information about the .zip drive, but most importantly retains the position of the first entry in memory. In that way when a .zip file is opened by software it simply has to read the end of the file to learn where to start reading, and reads all bits from beginning until it reaches the central directory again. This can be exploited simply by altering the value of this pointer to direct the reader to a file other than the first actual entry in the .zip. Any files that were listed in the archive prior will still be retained within the file, but will not appear or extract when viewed with certain utilities. Recovering the file is as simple as editing the pointer to actually begin at the start of the file as intended. This can be a great way to pass large amounts of data secretly, as .zip files are fairly common and it would not be suspicious to attach one to an email. 
+
+### Video Demonstration and Discussion
 There are two parts. The first shows the method, while the second discusses the behavior on other platforms.
 
 [.zip Data Hiding Part 1](https://drive.google.com/file/d/1SyiyVdYKbEnDFrc15svcrYiDD5XZlgPu/view)
