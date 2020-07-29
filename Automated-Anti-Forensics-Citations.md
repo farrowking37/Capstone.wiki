@@ -16,3 +16,7 @@
 || A basic, nontechnical overview of what steganography is. | 
 | 8 | Siper, Alan, et al. “The Rise of Steganography.” Proceedings of Student/Faculty Research Day, CSIS, Pace University, 6 May 2005.
 || A paper put together by students at Pace University discussing the history of Steganography. | 
+| 9 | Bodforss, Rikard. Rikard Bodforss - Ultra Responsible Disclosure. Performance by Rikard Bodforss, Rikard Bodforss - Ulra Responsible Disclosure, CS3STHLM, 30 Mar. 2020, www.youtube.com/watch?v=BYi3y7uD_F0.
+|| A video discussing the ethics of responsible disclosure | 
+| 10 | Strickland, Jonathan. “How Hackers Work.” HowStuffWorks, HowStuffWorks, 29 Oct. 2007, computer.howstuffworks.com/hacker3.htm.
+|| An article that contains a discussion of some laws related to computer security. | 
