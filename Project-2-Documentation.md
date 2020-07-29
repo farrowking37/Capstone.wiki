@@ -38,3 +38,11 @@ There are two parts. The first shows the method, while the second discusses the 
 [.zip Data Hiding Part 1](https://drive.google.com/file/d/1SyiyVdYKbEnDFrc15svcrYiDD5XZlgPu/view)
 
 [.zip Data Hiding Part 2](https://drive.google.com/file/d/1t9ZV7dksK3EnM10x1CpA5ph_I5I6Y7RW/view)
+
+## CipherPOC
+
+### Introduction
+CipherPOC is a proof of concept for a cipher that I have designed. It allows for the translation of standard ascii mixed text into a series of words picked from a wordlist allowing for one to many translation from characters to words. This technique is resistant to frequency analysis, and has room to develop into several interesting areas.
+
+### Demonstration and Discussion
+[CipherPOC Demonstration and Discussion](https://drive.google.com/file/d/1omF5TblRreOh89dY4m25yXJDV1HAodTd/view?usp=sharing)
