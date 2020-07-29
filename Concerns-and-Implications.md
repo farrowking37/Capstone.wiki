@@ -1,5 +1,5 @@
 # Concerns and Implications
-💡 This page discusses the concerns and implications of my project.
+> 💡 This page discusses the concerns and implications of my project.
 
 ## Legal Concerns and Implications
 ### Concerns and Implications
