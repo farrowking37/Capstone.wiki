@@ -6,7 +6,9 @@
     * [[Exfiltration Tool]]
   * [[Weekly Notes and Reflection]]
   * [Capstone Decompositions](https://github.com/farrowking37/Capstone/wiki#capstone-topic-decompositions)
+  * [[Concerns and Implications]]
   * [Citations](https://github.com/farrowking37/Capstone/wiki#Citations)
+
 
 
 
