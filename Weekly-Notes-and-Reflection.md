@@ -23,3 +23,6 @@ This week I completed the proof of concept that I had intended to create as the 
 
 # Week of July 20th
 This week was spent handling some administrative tasks for this project. I transferred my documentation of Project 1 into the github wiki, and wrote new textual documentation for my technique analysis in Project 2. In following weeks I will be working on making my proof of concept cipher operate on the actual bytecode of files rather than on only ASCII text. This would make it more of a data hiding tool, bringing it closer to an encryption technique. 
+
+# Week of July 27th
+This week was spent improving the quality of the documentation of this project. I transferred more of my documentation and written work for this project into this wiki. In addition, I recorded a ten minute discussion of my proof of concept program. This demonstrations covers the usage of the program, as well as the theory behind it, the techniques used to create it, and the next steps that I would like to take in development.
