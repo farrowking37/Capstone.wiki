@@ -20,3 +20,7 @@
 || A video discussing the ethics of responsible disclosure | 
 | 10 | Strickland, Jonathan. “How Hackers Work.” HowStuffWorks, HowStuffWorks, 29 Oct. 2007, computer.howstuffworks.com/hacker3.htm.
 || An article that contains a discussion of some laws related to computer security. | 
+| 11 | Kerry, Cameron F. “Why Protecting Privacy Is a Losing Game Today-and How to Change the Game.” Brookings, Brookings, 25 Oct. 2019, www.brookings.edu/research/why-protecting-privacy-is-a-losing-game-today-and-how-to-change-the-game/.
+|| An article written by someone involved in US policy creation speaking about the US's inability to pass effective data privacy legislation | 
+| 12 | Ruiz, David. “There Is No Middle Ground on Encryption.” Electronic Frontier Foundation, 3 May 2018, www.eff.org/deeplinks/2018/05/there-no-middle-ground-encryption.
+|| An article by the EFF discussing the importance of strong and encryption for the safe and secure internet. | 
