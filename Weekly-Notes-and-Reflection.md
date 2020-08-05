@@ -26,3 +26,6 @@ This week was spent handling some administrative tasks for this project. I trans
 
 # Week of July 27th
 This week was spent improving the quality of the documentation of this project. I transferred more of my documentation and written work for this project into this wiki. In addition, I recorded a ten minute discussion of my proof of concept program. This demonstrations covers the usage of the program, as well as the theory behind it, the techniques used to create it, and the next steps that I would like to take in development.
+
+# Week of August 3rd
+This week was spent creating some more formal documentation as part of the completion of this first capstone stage. I did another problem analysis, this time looking at the project from an ethical perspective. I also completed an Abstract, Problem, and Purpose statement for this project, which you can find in the "Automated Anti-Forensics" topic idea listed under the Documentation header.
