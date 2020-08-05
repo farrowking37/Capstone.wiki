@@ -1,0 +1,11 @@
+# Abstract
+Data privacy is a hot button issue within the cybersecurity space. To ensure that the information on our devices is always safe from unauthorized eyes, new techniques must be developed to combat the advancements made by attackers in retrieving this data. Attacks must also be protected against from our own governments, who may use techniques yet unknown or undisclosed to read our private thoughts. This capstone will aim to create a new data hiding technique and tool. This tool aims to be easy to use, portable, and resistant to analysis and other brute-force methods of information revealing. 
+
+
+# Problem/Research Statement
+As more and more of our work and personal life exist in the digital space, the protection of this information from outside viewers becomes increasingly critical. While in the early days of computing computers may be used to store only one’s work information, now Social Security Numbers, credit card details, entire personal histories, etc. are all tracked, uploaded, and shared. While there are many existing techniques to protect this data from those who would wish to steal or spy on it, encryption chief among them, there are still concerns in the infrastructure. The United States in particular tries to pass bills banning or weakening encryption constantly. For this reason, the development of a new data hiding technique that can be used on all kinds of data is emerging.
+
+# Purpose
+The purpose of this capstone project is to develop a new cipher tool that can be run against any file. This tool utilizes the existing concept of a one-time pad, allowing for any textual wordlist to be provided as a pad to encode the file. These files are automatically transformed into long strings of mixed text that can be stored, sent across the internet, and saved long term with little risk of their true nature being discovered. This process will also be reversible to ensure that any information hidden in this way can be retrieved when it is needed. 
+
+This capstone will explore the creation of this technique which already exists as a proof of concept. As part of its development multiple additional features will be explored, such as the creation of a GUI, command line only interaction, and the use of machine-language models in order to make encoded text read as if it were written by a human.
