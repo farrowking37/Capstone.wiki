@@ -8,6 +8,11 @@ The biggest legal concerns and implications for this project result from the fac
 I believe that the possibility for this tool causing legal issues are outweighed by the benefit that this tool provides. Firstly, it can be used in completely legitimate circumstances to protect your own data from those you may not want to see it. Secondly, by making the code of the tool available to download and analyze it can be used as a good teaching tool for others interested in studying the field of computer steganography. Finally, by making the tool publicly available should it be used in an engagement it will be easier to attempt to reverse the data hiding as the method will be laid clear. 
 Sources – The below two links discuss some of these issues. The first discusses some of the ethical arguments for various forms of disclosure. The second addresses some of the laws surrounding hacking, including a discussion of a German law that bans the possession of “Hacking Tools”
 
+## Sources
+Bodforss, Rikard. Rikard Bodforss - Ultra Responsible Disclosure. Performance by Rikard Bodforss, Rikard Bodforss - Ulra Responsible Disclosure, CS3STHLM, 30 Mar. 2020, www.youtube.com/watch?v=BYi3y7uD_F0.
+
+Strickland, Jonathan. “How Hackers Work.” HowStuffWorks, HowStuffWorks, 29 Oct. 2007, computer.howstuffworks.com/hacker3.htm.
+
 # Ethical Concerns and Implications
 ## Concerns and Implications
 The ethics of creating and releasing tools that can be used maliciously by attackers has long been an argument within the computer security field. Some might argue that someone who releases a tool knowing that it could be misused to cause damage is complicit in the harm they might cause. By their argument the release of my finalized data hiding tool would make me responsible should that tool ever be used to successfully hide data.
