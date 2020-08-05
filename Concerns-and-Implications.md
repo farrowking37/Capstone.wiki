@@ -17,4 +17,5 @@ In some ways, my data hiding technique could be likened to a form of encryption.
 
 ## Sources
 Kerry, Cameron F. “Why Protecting Privacy Is a Losing Game Today-and How to Change the Game.” Brookings, Brookings, 25 Oct. 2019, www.brookings.edu/research/why-protecting-privacy-is-a-losing-game-today-and-how-to-change-the-game/.
+
 Ruiz, David. “There Is No Middle Ground on Encryption.” Electronic Frontier Foundation, 3 May 2018, www.eff.org/deeplinks/2018/05/there-no-middle-ground-encryption.
