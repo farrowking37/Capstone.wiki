@@ -17,4 +17,6 @@ In order to complete this project, I believe I would have to accomplish the foll
 
 [[Project 2 Documentation]]
 
+[[Historical Background]]
+
 [[Abstract, Problem, and Purpose Statements]]
