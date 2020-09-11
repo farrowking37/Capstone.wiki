@@ -29,3 +29,6 @@ This week was spent improving the quality of the documentation of this project. 
 
 # Week of August 3rd
 This week was spent creating some more formal documentation as part of the completion of this first capstone stage. I did another problem analysis, this time looking at the project from an ethical perspective. I also completed an Abstract, Problem, and Purpose statement for this project, which you can find in the "Automated Anti-Forensics" topic idea listed under the Documentation header.
+
+# Week of September 11th
+After taking some time off from this project to enjoy what was left of my summer break and to settle back into classes I have now returned to actively working on this project. My POC code, now called Ishmael, can now encode any given file into a string generated through the use of a wordlist. I will also be spending time this week more formally documenting some of the background behind my project.
