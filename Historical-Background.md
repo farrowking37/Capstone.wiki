@@ -5,9 +5,23 @@ Following Caesar several other cipher designs were created. The Vignere Cipher i
 
 This work also takes inspiration from other stenographic techniques that have only become possible in the digital age. By operating directly on the binary code of files, rather than on characters in a message, entire messages can be hidden or transformed to in these ways. I've also take some inspiration from spammimic.com, which also aims to create ciphers whose outputs resemble innocuous files. 
 
+# Steganography vs. Encryption
+While they are related, steganography and encryption are very different techniques. As previously discussed, steganography is the "technique of hiding secret data within an ordinary, non-secret, file or message" [13]. Encryption, on the other hand, does not seek to hide data from detection. Rather, it converts readable plaintext into apparently random ciphertext [14]. In computing, this is commonly accomplished by generating a set of random keys, and using those keys to mathematically transform the plaintext into ciphertext in a manner that is almost impossible to reverse without the original key [14]. In other words, steganography hides data by making it hard for others to locate it within the system. Encryption hides data by making it hard to understand what the data is, even if the encrypted data is in plain view. 
+
+# History of Encryption
+While encryption is a common technology to interact with in our day to day lives, it has existed for thousands of years [15]. Early examples include a code used to conceal the recipe for a type of pottery glaze used in ancient Mesopotamia in around 1500 B.C.E. [15]. The _Kama Sutra_ indicates that "men and women should practice cryptography", indicating that this had become a common method by about the 4th century [15]. The invention of the cipher disc by Leon Battista Alberti in 1450 was the first major innovation made by a Western source in the field of cryptography and encryption [15]. The biggest developments in the history of computer cryptography first occur during the second world war. During this period the Enigma machine was in common use, a complex letter substitution encryption scheme. Eventually, it too was broken by several computer scientists across the globe with the most famous work having been completed by Alan Turing [16]. 
+
+This period marks the beginning in computer cryptography, a relatively niche field that began to expand rapidly after Whitfield Diffie and Martin Hellman published their paper "New Direction in Cryptography" in 1976 [16]. This paper was the first to put for the idea of public key cryptography, the fundamental encryption scheme used in nearly all web transactions today [16]. The year 1976 also marks the first version of DES having been created by IBM, adopted by the United States as the official data encryption standard [16]. These two algorithms represent the first in what are now the two common types of encryption schemes, Symmetric and Asymmetric. In a symmetric scheme, the same key used to encrypt the file also decrypts it. In an asymmetric, also known as a public key scheme, each user has two keys, one private and one public. When user A wants to send a message to user B, they encrypt their message with user B's public key. This process can only be reversed by user B's private key, which only they should have a copy of [16]. 
+
+Further development's in the field have been primarily to make the mathematical functions driving these schemes more resistant against attacks. The development of schemes like RSA in 1977, PGP in 1991, SSL 3.0 in 1996, AES in 2001, and TLS 1.3 in 2018 have all created new formulas and methods that make it as hard as possible for an attacker to decrypt data without having a copy of the keys used to encrypt it [14][16][17]. 
+
+As quantum computing becomes a bigger part of the market, there are questions as to whether our current encryption standards will be able to remain relevant. Early work by researchers has shown that it is possible for a quantum computer to break encryption schemes far more effectively than classic computers [18]. Some experts have estimated that within 25 years even strong encryption schemes like 2048 bit RSA may be possible to crack in under 8 hours with a significantly powerful quantum device [18]. This will only spur the development of more, quantum resistant encryption schemes so that we can continue to protect our data from malicious agents.
+
 # Further Reading
 https://www.britannica.com/topic/Vigenere-cipherhistor
 
 http://www.csis.pace.edu/~ctappert/srd2005/d1.pdf
 
 https://www.spammimic.com/index.cgi
+
+https://www.cloudflare.com/learning/ssl/what-is-encryption/
