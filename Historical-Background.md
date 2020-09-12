@@ -7,5 +7,7 @@ This work also takes inspiration from other stenographic techniques that have on
 
 # Further Reading
 https://www.britannica.com/topic/Vigenere-cipherhistor
+
 http://www.csis.pace.edu/~ctappert/srd2005/d1.pdf
+
 https://www.spammimic.com/index.cgi
