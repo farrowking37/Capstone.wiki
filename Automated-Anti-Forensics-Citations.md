@@ -24,3 +24,5 @@
 || An article written by someone involved in US policy creation speaking about the US's inability to pass effective data privacy legislation | 
 | 12 | Ruiz, David. “There Is No Middle Ground on Encryption.” Electronic Frontier Foundation, 3 May 2018, www.eff.org/deeplinks/2018/05/there-no-middle-ground-encryption.
 || An article by the EFF discussing the importance of strong and encryption for the safe and secure internet. | 
+| 13 | Rouse, Margaret. “Steganography.” SearchSecurity, December 2018, https://searchsecurity.techtarget.com/definition/steganography
+|| An article by the EFF discussing the importance of strong and encryption for the safe and secure internet. | 
