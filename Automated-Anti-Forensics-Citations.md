@@ -25,4 +25,4 @@
 | 12 | Ruiz, David. “There Is No Middle Ground on Encryption.” Electronic Frontier Foundation, 3 May 2018, www.eff.org/deeplinks/2018/05/there-no-middle-ground-encryption.
 || An article by the EFF discussing the importance of strong and encryption for the safe and secure internet. | 
 | 13 | Rouse, Margaret. “Steganography.” SearchSecurity, December 2018, https://searchsecurity.techtarget.com/definition/steganography
-|| An article by the EFF discussing the importance of strong and encryption for the safe and secure internet. | 
+|| A definition and brief history of Stegnaography written by Margaret Rouse, a tech educator. | 
