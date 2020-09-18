@@ -30,5 +30,8 @@ This week was spent improving the quality of the documentation of this project. 
 # Week of August 3rd
 This week was spent creating some more formal documentation as part of the completion of this first capstone stage. I did another problem analysis, this time looking at the project from an ethical perspective. I also completed an Abstract, Problem, and Purpose statement for this project, which you can find in the "Automated Anti-Forensics" topic idea listed under the Documentation header.
 
-# Week of September 11th
+# Week of September 7th
 After taking some time off from this project to enjoy what was left of my summer break and to settle back into classes I have now returned to actively working on this project. My POC code, now called Ishmael, can now encode any given file into a string generated through the use of a wordlist. I will also be spending time this week more formally documenting some of the background behind my project.
+
+# Week of September 14th
+This week was spent revising my historical background documentation. Adding a summary of the history of encryption, as well as discussing the difference between encryption and steganograpy. Additionally, I revised my initial description of the history of steganography to remove any references to early encryption techniques.
