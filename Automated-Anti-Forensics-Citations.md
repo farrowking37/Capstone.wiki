@@ -36,6 +36,6 @@
 || The online NIST page discussing the history of the development and adoption of the AES encryption standard. | 
 | 18 |Gidney, Craig, and Martin Ekera. “How a Quantum Computer Could Break 2048-Bit RSA Encryption in 8 Hours.” MIT Technology Review, MIT Technology Review, 30 May 2019, www.technologyreview.com/2019/05/30/65724/how-a-quantum-computer-could-break-2048-bit-rsa-encryption-in-8-hours/.  
 || A layman's breakdown of the technical paper written by Craig Gidney and Martin Ekera, discussing the weakness of encryption schemes like RSA 2048 to quantum computers.| 
-
-Waddell, Kaveh. “How Encryption Technology Can Be Traced Back to the Kama Sutra.” The Atlantic, Atlantic Media Company, 13 Jan. 2016, www.theatlantic.com/technology/archive/2016/01/the-long-and-winding-history-of-encryption/423726/. 
+| 19 | Judge, James. “Steganography: Past, Present, Future” Sans Information Security Reading Room, 30 November 2001. 
+|| A writeup on the history of steganography up to about the year 2001, written by James Judge as part of their completion of a GIAC certification.
 
