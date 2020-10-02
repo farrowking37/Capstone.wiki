@@ -35,3 +35,9 @@ After taking some time off from this project to enjoy what was left of my summer
 
 # Week of September 14th
 This week was spent revising my historical background documentation. Adding a summary of the history of encryption, as well as discussing the difference between encryption and steganograpy. Additionally, I revised my initial description of the history of steganography to remove any references to early encryption techniques.
+
+# Week of September 23rd
+This week was spent preparing myself to perform a performance analysis on Ishmael. I knew what I wanted to measure, namely the overall runtime and the effects that various word lists could have on a program. However, to perform this I knew that I would be recording a lot of data, and I wanted to make sure that any data set I captured would be enough to draw some conclusions. I also had to update the current code for Ishmael to add a timer that recorded the overall encryption time. 
+
+# Week of September 30th
+This week I actually performed the performance analysis. While I had investigated automating this process I ultimately decided that the time I would spend more time getting automation working. Overall, there were very few issues with running this test. The only significant issue that I had were due to an error in code structure that could cause a fatal memory leak error. With that issue exposed, and some more data in hand, I believe the program should overall perform much better in future. 
