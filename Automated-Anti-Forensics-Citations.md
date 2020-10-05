@@ -40,5 +40,6 @@
 || A writeup on the history of steganography up to about the year 2001, written by James Judge as part of their completion of a GIAC certification.
 | 20 | Bushwick, Sophie. “New Encryption System Protects Data from Quantum Computers.” Scientific American, Scientific American, 8 Oct. 2019, www.scientificamerican.com/article/new-encryption-system-protects-data-from-quantum-computers/.  
 || An article in the Scientific American discussing some of the problems with current encryption schemes as well as IBM's research.
-
+| 21 | Harmon, Elliot. “Congress Must Stop the Graham-Blumenthal Anti-Security Bill.” Electronic Frontier Foundation, Electronic Frontier Foundation, 12 Mar. 2020, www.eff.org/deeplinks/2020/01/congress-must-stop-graham-blumenthal-anti-security-bill. 
+|| An analysis of the EARN IT act by the Electronic Freedom Foundation.
 
