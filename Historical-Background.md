@@ -20,6 +20,8 @@ As quantum computing becomes a bigger part of the market, there are questions as
 
 The name is "short for Cryptographic Suite for Algebraic Lattices", and utilizes a technique that is currently though to be unbreakable by either a classical or quantum algorithm [20]. These algorithms work by generating a list of large numbers, and then adding only some of those numbers together to create the final result [20]. This process is similar to the same principal working behind the multiplication of large primes, but unlike that method does not have an existing quantum algorithm that can quickly brute force the solution [20]. IBM has made this encryption scheme open source, and hoped to use it to encrypt the cloud base data they host by 2020 [20].
 
+Another big question with regards to encryption, at least here in the United States, is it's continued legality [21]. Encryption is frequently attacked by legislators within the Congress, who desire to create backdoors within encryption protocols to ensure that the government can intercept all communication [21]. This is inherently insecure, as any backdoor could be reverse engineered or discovered by a group with malicious intent [21]. The current bill in a long line of these bills is the "Eliminating Abusive and Rampant Neglect of Interactive Technologies (EARN IT) Act", which would strip critical legal protections away from websites if they refused to comply with a government legislation board [21].
+
 
 
 # Further Reading
