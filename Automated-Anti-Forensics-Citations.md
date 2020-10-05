@@ -38,4 +38,7 @@
 || A layman's breakdown of the technical paper written by Craig Gidney and Martin Ekera, discussing the weakness of encryption schemes like RSA 2048 to quantum computers.| 
 | 19 | Judge, James. “Steganography: Past, Present, Future” Sans Information Security Reading Room, 30 November 2001. 
 || A writeup on the history of steganography up to about the year 2001, written by James Judge as part of their completion of a GIAC certification.
+| 20 | Bushwick, Sophie. “New Encryption System Protects Data from Quantum Computers.” Scientific American, Scientific American, 8 Oct. 2019, www.scientificamerican.com/article/new-encryption-system-protects-data-from-quantum-computers/.  
+|| An article in the Scientific American discussing some of the problems with current encryption schemes as well as IBM's research.
+
 
