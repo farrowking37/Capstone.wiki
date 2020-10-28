@@ -42,4 +42,6 @@
 || An article in the Scientific American discussing some of the problems with current encryption schemes as well as IBM's research.
 | 21 | Harmon, Elliot. “Congress Must Stop the Graham-Blumenthal Anti-Security Bill.” Electronic Frontier Foundation, Electronic Frontier Foundation, 12 Mar. 2020, www.eff.org/deeplinks/2020/01/congress-must-stop-graham-blumenthal-anti-security-bill. 
 || An analysis of the EARN IT act by the Electronic Freedom Foundation.
+| 22 | “What is Encryption?” Cloudflare, Cloudflare, 21 Nov. 2019, www.cloudflare.com/learning/ssl/how-does-ssl-work/. 
+|| A writeup by CloudFlare, a leading encryption provider, on the basics of encryption|
 
