@@ -44,4 +44,6 @@
 || An analysis of the EARN IT act by the Electronic Freedom Foundation.
 | 22 | “What is Encryption?” Cloudflare, Cloudflare, 21 Nov. 2019, www.cloudflare.com/learning/ssl/how-does-ssl-work/. 
 || A writeup by CloudFlare, a leading encryption provider, on the basics of encryption|
+| 23 | Pistoia, Marco. “Chapter 10.2 Secret-Key Cryptography.” Enterprise Java(Tm) Security: Building Secure J2EE(Tm) Applications, by Marco Pistoia, Pearson, 2004. Accessed via: https://www.informit.com/articles/article.aspx?p=170808&amp;seqNum=2
+|| A section of a Java security textbook discussing some more formal encryption theory |
 
