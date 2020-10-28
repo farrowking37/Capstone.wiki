@@ -1,5 +1,12 @@
 # Purpose
-This page serves to walk through the basic theory behind Ishmael. Here I will discuss some of the basics behind using Ishmael, some best practices for using the program, as well as showing a diagram walking through the basic Ishmael encryption process.
+This page has two purposes. Firstly, to discuss the basic theory of encryption, and document some similar encryption techniques that have inspired the creation of Ishmael. In addition, it serves to walk through the basic theory behind Ishmael. I will also be discussing some of the basics behind using Ishmael, some best practices for using the program, as well as showing a diagram walking through the basic Ishmael encryption process.
+
+# General Encryption Theory
+Put simply, encryption "is a way of scrambling data so that only authorized parties can understand the information" [22]. Encryption techniques convert human readable plaintext into unreadable ciphertext [22]. While the results of encryption may seem random, the results are logical and predictable, such that the encryption can be undone should a party have access to the key (or keys) used to encrypt the data [22]. A good encryption scheme is one that is resistant to brute force attacks that attempt each possible key [22]. While many schemes have been created throughout the years, they can be generally described as symmetric or asymmetric [22]. In a symmetric encryption scheme, the key that encrypts the data is also able to decrypt the data. In an asymmetric scheme, each party has two keys, one private and one public. Data encrypted with a parties public key can only be decrypted with their private key [22].
+
+More technically, many modern encryption schemes operate as block ciphers. Data is divided into equally sized chunks, and each chunk is transformed using the key [23]. These transformations are logical and predictable, while also allowing for a high degree in variability based on the key [23]. If even one bit is changed in the key, the resulting ciphertext should see at least a 50 percent change if scheme is effective [23]. 
+
+# Techniques that Inspired Ishmael
 
 # Ishmael Basics and Theory
 Ishmael is a program of my own design. It operates as a form of encryption, encrypting any file into a series of words picked from a provided word list. It does this in a way that is resistant to frequency analysis, does not require that the original file or word list is maintained on disk for long periods of time, encrypts entirely within memory, and is completely reversible. 
