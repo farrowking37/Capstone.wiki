@@ -42,7 +42,7 @@
 || An article in the Scientific American discussing some of the problems with current encryption schemes as well as IBM's research.
 | 21 | Harmon, Elliot. “Congress Must Stop the Graham-Blumenthal Anti-Security Bill.” Electronic Frontier Foundation, Electronic Frontier Foundation, 12 Mar. 2020, www.eff.org/deeplinks/2020/01/congress-must-stop-graham-blumenthal-anti-security-bill. 
 || An analysis of the EARN IT act by the Electronic Freedom Foundation.
-| 22 | “What is Encryption?” Cloudflare, Cloudflare, 21 Nov. 2019, www.cloudflare.com/learning/ssl/how-does-ssl-work/. 
+| 22 | “What is Encryption?” Cloudflare, Cloudflare, 21 Nov. 2019, https://www.cloudflare.com/learning/ssl/what-is-encryption/. 
 || A writeup by CloudFlare, a leading encryption provider, on the basics of encryption|
 | 23 | Pistoia, Marco. “Chapter 10.2 Secret-Key Cryptography.” Enterprise Java(Tm) Security: Building Secure J2EE(Tm) Applications, by Marco Pistoia, Pearson, 2004. Accessed via: https://www.informit.com/articles/article.aspx?p=170808&amp;seqNum=2
 || A section of a Java security textbook discussing some more formal encryption theory |
