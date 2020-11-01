@@ -50,7 +50,7 @@
 || A medium post written by Nicole Zhu, a computer engineer who currently is employed by Parity, a blockchain framework. She has formerly held a position and Stanford. |
 | 25 | Loeffler, John. “How Peter Shor's Algorithm Is Destined to Put an End to Modern Encryption.” Interesting Engineering, Interesting Engineering, 19 May 2019, interestingengineering.com/how-peter-shors-algorithm-dooms-rsa-encryption-to-failure.  
 || An article written by John Loeffler discussing the Shor's algorithm in greater detail.|
-
-
+| 26 | Mann, Charles C. “A Primer on Public-Key Encryption.” The Atlantic, Atlantic Media Company, 1 Sept. 2002, www.theatlantic.com/magazine/archive/2002/09/a-primer-on-public-key-encryption/302574/. 
+|| An article written by Charles C. Mann breaking down the math behind RSA, and discussing the usages of public key cryptography.|
 
 
