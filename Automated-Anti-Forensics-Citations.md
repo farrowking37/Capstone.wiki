@@ -56,3 +56,5 @@
 || A guide to encryption using a standard Gnu encryption library written by Peter Loshin.|
 | 28 | Dooley J.F. (2018) Crypto Goes to War: The American Civil War 1861–1865. In: History of Cryptography and Cryptanalysis. History of Computing. Springer, Cham. https://doi.org/10.1007/978-3-319-90443-6_5
 || A chapter within the book of History of Cryptography and Cryptanalysis discussing the history of Cryptography throughout the American Civil War.|
+| 29 | Hannan, Shaikh A., and Ali M. A. M. Asif. "Analysis of Polyalphabetic Transposition Cipher Techniques used for Encryption and Decryption." International Journal of Computer Science and Software Engineering, vol. 6, no. 2, 2017, pp. 41-46. ProQuest, https://cobalt.champlain.edu/login?url=https://www.proquest.com/docview/1902446099?accountid=40345. 
+|| A paper that analysis several early polyalphabetic cipher techinques|
