@@ -52,5 +52,9 @@
 || An article written by John Loeffler discussing the Shor's algorithm in greater detail.|
 | 26 | Mann, Charles C. “A Primer on Public-Key Encryption.” The Atlantic, Atlantic Media Company, 1 Sept. 2002, www.theatlantic.com/magazine/archive/2002/09/a-primer-on-public-key-encryption/302574/. 
 || An article written by Charles C. Mann breaking down the math behind RSA, and discussing the usages of public key cryptography.|
+| 27 | Loshin, Peter. Simple Steps to Data Encryption: a Practical Guide to Secure Computing. Elsevier Science, 2013. 
+|| A guide to encryption using a standard Gnu encryption library written by Peter Loshin.|
+
+
 
 
