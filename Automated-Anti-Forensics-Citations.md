@@ -48,4 +48,9 @@
 || A section of a Java security textbook discussing some more formal encryption theory |
 | 24 | Zhu, Nicole. “Introduction to Cryptography: One Time Pads and Stream Ciphers.” Medium, Coinmonks, 24 Feb. 2020, medium.com/coinmonks/introduction-to-cryptography-one-time-pads-and-stream-ciphers-3b62c7003da8. 
 || A medium post written by Nicole Zhu, a computer engineer who currently is employed by Parity, a blockchain framework. She has formerly held a position and Stanford. |
+| 25 | Loeffler, John. “How Peter Shor's Algorithm Is Destined to Put an End to Modern Encryption.” Interesting Engineering, Interesting Engineering, 19 May 2019, interestingengineering.com/how-peter-shors-algorithm-dooms-rsa-encryption-to-failure.  
+|| An article written by John Loeffler discussing the Shor's algorithm in greater detail.|
+
+
+
 
