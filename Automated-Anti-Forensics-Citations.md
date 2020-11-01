@@ -54,7 +54,5 @@
 || An article written by Charles C. Mann breaking down the math behind RSA, and discussing the usages of public key cryptography.|
 | 27 | Loshin, Peter. Simple Steps to Data Encryption: a Practical Guide to Secure Computing. Elsevier Science, 2013. 
 || A guide to encryption using a standard Gnu encryption library written by Peter Loshin.|
-
-
-
-
+| 28 | Dooley J.F. (2018) Crypto Goes to War: The American Civil War 1861–1865. In: History of Cryptography and Cryptanalysis. History of Computing. Springer, Cham. https://doi.org/10.1007/978-3-319-90443-6_5
+|| A chapter within the book of History of Cryptography and Cryptanalysis discussing the history of Cryptography throughout the American Civil War.|
