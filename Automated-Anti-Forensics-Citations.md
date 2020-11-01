@@ -58,3 +58,5 @@
 || A chapter within the book of History of Cryptography and Cryptanalysis discussing the history of Cryptography throughout the American Civil War.|
 | 29 | Hannan, Shaikh A., and Ali M. A. M. Asif. "Analysis of Polyalphabetic Transposition Cipher Techniques used for Encryption and Decryption." International Journal of Computer Science and Software Engineering, vol. 6, no. 2, 2017, pp. 41-46. ProQuest, https://cobalt.champlain.edu/login?url=https://www.proquest.com/docview/1902446099?accountid=40345. 
 || A paper that analysis several early polyalphabetic cipher techinques|
+| 30 | Hern, Alex. “How Did the Enigma Machine Work?” The Guardian, Guardian News and Media, 14 Nov. 2014, www.theguardian.com/technology/2014/nov/14/how-did-enigma-machine-work-imitation-game. 
+|| An article in the guardian that analyzes how the Enigma machine worked. |
